@@ -33,5 +33,5 @@ Open `index.html` in a browser. No build step or server is needed.
 - **Product pages:** every product has its own page (`product-<cut>.html`; the Asado Box stays at `product.html`).
 - **Cart that remembers:** Add to cart saves to the browser (localStorage), so the cart, checkout summary and header count stay in step across pages. Order confirmed clears it.
 - **Build a box:** `box.html` lets shoppers pick 6 to 10 packs with 10% off the box.
-- **Brand options:** `brand.html` shows three name and logo directions. "Store name" stays until one is chosen.
+- **Brand options:** `brand.html` shows three name and logo directions. Koty chose Corte & Leña on Dec 13, and it now replaces the "Store name" placeholder.
 - **Spanish:** the Español button in the header switches every page to Spanish and remembers the choice. Translations live in `es.js`.
