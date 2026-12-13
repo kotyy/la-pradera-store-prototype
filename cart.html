@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart · Store name prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#171513}
+a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#171513;background:#9FD3A8;padding:3px 8px;border-radius:4px;align-self:flex-start}
+.h2{margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#545454;flex:1 1 200px}
+.field input,.field select{min-height:46px;border:1px solid #D9D9D9;border-radius:6px;padding:0 12px;font-size:15px;color:#1A1A1A;background:#fff;font-family:inherit}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #5A534B;background:transparent;color:#EFE9DF;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}.chip[aria-pressed=true]{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #E0632F;background:#E0632F;color:#171513;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+.qbtn{width:44px;height:44px;border:1.5px solid #5A534B;border-radius:6px;background:transparent;color:#EFE9DF;font-size:18px;cursor:pointer}
+</style>
+<style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
+
+</head>
+<body>
+<div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins, and prices, weights and answers are sample copy to confirm before launch.</div>
+<div style="background:#3F5A3A;padding:10px 24px;text-align:center;font-size:14px">Ships frozen to the lower 48 · Free shipping over $199 · Order by Dec 17 for Christmas delivery</div>
+<header style="border-bottom:1px solid #3A3530">
+<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
+<a href="cart.html" style="font-size:15px;font-weight:600">Cart</a>
+</div>
+</header><main style="max-width:1280px;margin:0 auto;padding:40px 32px 96px;display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="tag">Cart page</span><span style="font-size:13px;color:#A39C92"><a href="index.html" style="color:#A39C92">Home</a> / Cart</span></div>
+<h1 style="margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:80px;line-height:.92;text-transform:uppercase">Your cart</h1>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:24px">
+<div style="background:#221F1B;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px"><span class="tag">Free shipping bar</span><div style="font-size:15px"><span id="shipmsg"></span></div><div style="height:8px;background:#3A3530;border-radius:999px;overflow:hidden"><div id="bar" style="height:100%;background:#E0632F;border-radius:999px"></div></div></div>
+<div><div id="lines"></div></div>
+<div id="upsell"><div style="border:1px dashed #5A534B;border-radius:10px;padding:16px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><img src="images/chorizo.jpg" alt="Grilling chorizo" style="width:72px;height:72px;object-fit:cover;border-radius:8px"><div style="flex:1 1 200px;display:flex;flex-direction:column;gap:4px"><span class="tag">Cart upsell</span><b>Add chorizo for the grill</b><span style="font-size:14px;color:#A39C92">8 links · 2 lb · gets you free shipping</span></div><button type="button" id="addchorizo" style="min-height:44px;padding:0 18px;border:none;border-radius:6px;background:#E0632F;color:#171513;font-weight:600;cursor:pointer;font-family:inherit">Add · $16</button></div></div>
+<a href="shop.html" style="color:#E0632F;font-weight:600">← Keep shopping</a>
+</div>
+<aside style="flex:1 1 340px;background:#221F1B;border-radius:12px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font-size:20px">Order summary</h2>
+<div style="display:flex;justify-content:space-between;font-size:15px"><span>Subtotal</span><span style="font-family:'IBM Plex Mono',monospace"><span id="subtotal"></span></span></div>
+<div style="display:flex;justify-content:space-between;font-size:15px"><span>Frozen shipping</span><span style="font-family:'IBM Plex Mono',monospace"><span id="shipping"></span></span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span class="tag">Delivery date picker</span><span style="font-size:14px;font-weight:600">Pick a delivery day</span><div role="group" aria-label="Delivery day" style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="chip day" data-day="Thu, Dec 17" aria-pressed="true">Thu, Dec 17</button><button type="button" class="chip day" data-day="Fri, Dec 18" aria-pressed="false">Fri, Dec 18</button><button type="button" class="chip day" data-day="Tue, Dec 22" aria-pressed="false">Tue, Dec 22</button></div><span style="font-size:13px;color:#A39C92">We ship Monday to Wednesday so boxes never sit in a warehouse over the weekend.</span></div>
+<div style="border-top:1px solid #3A3530;padding-top:14px;display:flex;justify-content:space-between;font-size:18px;font-weight:600"><span>Total</span><span style="font-family:'IBM Plex Mono',monospace"><span id="total"></span></span></div>
+<a href="checkout.html" class="btn" style="background:#E0632F;color:#171513;min-height:52px;font-size:16px">Check out</a>
+<span style="font-size:13px;color:#A39C92;text-align:center">Taxes are calculated at checkout.</span>
+</aside>
+</div>
+</main><footer style="border-top:1px solid #3A3530">
+<div style="max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:320px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><span style="color:#A39C92;line-height:1.5">Argentine meat from La Pradera, Mendoza. Frozen at the plant, shipped to your door.</span></div>
+<nav aria-label="Shop" style="display:flex;flex-direction:column;gap:10px"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a></nav>
+<nav aria-label="Learn" style="display:flex;flex-direction:column;gap:10px"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Asado guide</a></nav>
+</div>
+</footer></div>
+<button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
+<script>
+(function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';
+function set(){document.documentElement.classList.toggle('show-labels',on);b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Hide Shopify labels':'Show Shopify labels';}
+b.addEventListener('click',function(){on=!on;localStorage.setItem('labels',on?'1':'0');set();});set();})();
+</script>
+<script>
+let qty=1,ch=0;const f=n=>'$'+n.toFixed(2);
+function line(name,sub,img,q,price,id){return `<div style="display:flex;gap:18px;align-items:center;padding:18px 0;border-bottom:1px solid #3A3530"><img src="${img}" alt="${name}" style="width:96px;height:96px;object-fit:cover;border-radius:8px;flex:none"><div style="flex:1;display:flex;flex-direction:column;gap:4px;min-width:0"><b style="font-size:17px">${name}</b><span style="font-size:14px;color:#A39C92">${sub}</span><div style="display:flex;align-items:center;gap:6px;margin-top:8px"><button type="button" class="qbtn" data-id="${id}" data-d="-1" aria-label="Decrease quantity">−</button><span style="min-width:32px;text-align:center;font-family:'IBM Plex Mono',monospace">${q}</span><button type="button" class="qbtn" data-id="${id}" data-d="1" aria-label="Increase quantity">+</button></div></div><span style="font-family:'IBM Plex Mono',monospace;font-size:17px">${f(price*q)}</span></div>`;}
+function render(){let h=line('The Asado Box','Pack Asado · Serves 6 to 8','images/box_asado.jpg',qty,189,'box');
+if(ch>0)h+=line('Grilling chorizo','Chorizo parrillero · 8 links','images/chorizo.jpg',ch,16,'ch');
+document.getElementById('lines').innerHTML=h;
+const sub=189*qty+16*ch,free=sub>=199,ship=free?0:24.99;
+document.getElementById('subtotal').textContent=f(sub);document.getElementById('shipping').textContent=free?'Free':f(ship);document.getElementById('total').textContent=f(sub+ship);
+document.getElementById('shipmsg').textContent=free?'You get free frozen shipping.':'Add '+f(199-sub)+' more for free frozen shipping.';
+document.getElementById('bar').style.width=Math.min(100,Math.round(sub/199*100))+'%';
+document.getElementById('upsell').style.display=ch===0?'block':'none';
+document.querySelectorAll('.qbtn').forEach(b=>b.onclick=()=>{const d=+b.dataset.d;if(b.dataset.id==='box')qty=Math.max(1,qty+d);else ch=Math.max(0,ch+d);render();});}
+document.getElementById('addchorizo').onclick=()=>{ch=1;render();};
+document.querySelectorAll('.day').forEach(b=>b.addEventListener('click',()=>document.querySelectorAll('.day').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'))));
+render();
+</script>
+</body>
+</html>

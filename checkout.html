@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout · Store name prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#171513}
+a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#171513;background:#9FD3A8;padding:3px 8px;border-radius:4px;align-self:flex-start}
+.h2{margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#545454;flex:1 1 200px}
+.field input,.field select{min-height:46px;border:1px solid #D9D9D9;border-radius:6px;padding:0 12px;font-size:15px;color:#1A1A1A;background:#fff;font-family:inherit}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #5A534B;background:transparent;color:#EFE9DF;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}.chip[aria-pressed=true]{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #E0632F;background:#E0632F;color:#171513;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+.qbtn{width:44px;height:44px;border:1.5px solid #5A534B;border-radius:6px;background:transparent;color:#EFE9DF;font-size:18px;cursor:pointer}
+</style>
+<style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
+
+</head>
+<body>
+<div style="background:#FFFFFF;font-family:Inter,system-ui,sans-serif"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: Shopify hosts the real checkout. Only the logo, colors and fonts can be branded.</div>
+<div style="background:#FFFFFF;color:#1A1A1A;font-family:Inter,system-ui,sans-serif;min-height:900px">
+<header style="border-bottom:1px solid #E6E6E6"><div style="max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;color:#171513">Store name</a><a href="cart.html" style="color:#3F5A3A;font-weight:600;font-size:14px">← Back to cart</a></div></header>
+<div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap">
+<form style="flex:999 1 520px;min-width:0;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px" onsubmit="return false">
+<span class="tag">Shopify checkout (branding only)</span>
+<section style="display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:20px">Contact</h2>
+<label class="field">Email<input type="email" autocomplete="email" placeholder="you@example.com"></label>
+<label style="display:flex;gap:10px;align-items:center;font-size:14px;min-height:44px"><input type="checkbox">Email me grilling guides and new arrivals</label></section>
+<section style="display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:20px">Delivery</h2>
+<label class="field">Country<select><option>United States</option></select></label>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><label class="field">First name<input autocomplete="given-name"></label><label class="field">Last name<input autocomplete="family-name"></label></div>
+<label class="field">Address<input autocomplete="address-line1"></label>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><label class="field">City<input autocomplete="address-level2"></label><label class="field">State<input autocomplete="address-level1"></label><label class="field">ZIP code<input autocomplete="postal-code" inputmode="numeric"></label></div>
+<label class="field">Phone, for delivery updates<input type="tel" autocomplete="tel"></label></section>
+<section style="display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:20px">Shipping method</h2>
+<label style="min-height:52px;border:2px solid #3F5A3A;border-radius:6px;padding:12px 14px;display:flex;gap:12px;align-items:center;font-size:15px"><input type="radio" name="ship" checked><span style="flex:1">Frozen 2-day with dry ice<br><span style="font-size:13px;color:#707070">Arrives Thu, Dec 17</span></span><b>$24.99</b></label>
+<label style="min-height:52px;border:1px solid #D9D9D9;border-radius:6px;padding:12px 14px;display:flex;gap:12px;align-items:center;font-size:15px"><input type="radio" name="ship"><span style="flex:1">Frozen overnight<br><span style="font-size:13px;color:#707070">Arrives Tue, Dec 15</span></span><b>$44.99</b></label></section>
+<section style="display:flex;flex-direction:column;gap:12px"><h2 style="margin:0;font-size:20px">Payment</h2>
+<div style="border:1px dashed #BDBDBD;border-radius:6px;padding:24px;font-size:14px;color:#707070;text-align:center;line-height:1.5">Shopify's secure card, Shop Pay, Apple Pay and PayPal fields appear here.<br>This prototype doesn't collect payment details.</div></section>
+<a href="confirmed.html" class="btn" style="background:#3F5A3A;color:#FFFFFF;min-height:56px;font-size:17px">Pay now</a>
+</form>
+<aside style="flex:1 1 340px;background:#F5F5F5;border-left:1px solid #E6E6E6;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;gap:14px;align-items:center"><img src="images/box_asado.jpg" alt="The Asado Box" style="width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid #E6E6E6"><div style="flex:1"><b style="font-size:15px">The Asado Box</b><br><span style="font-size:13px;color:#707070">Serves 6 to 8 · Qty 1</span></div><span style="font-family:'IBM Plex Mono',monospace">$189.00</span></div>
+<div style="display:flex;gap:10px"><label for="code" style="position:absolute;left:-9999px">Discount code</label><input id="code" placeholder="Discount code" style="flex:1;min-height:46px;border:1px solid #D9D9D9;border-radius:6px;padding:0 12px;font-size:15px;font-family:inherit"><button type="button" style="min-height:46px;padding:0 16px;border:1px solid #D9D9D9;border-radius:6px;background:#EDEDED;font-weight:600;cursor:pointer;font-family:inherit">Apply</button></div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span>Subtotal</span><span>$189.00</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span>Shipping</span><span>$24.99</span></div>
+<div style="display:flex;justify-content:space-between;font-size:14px;color:#707070"><span>Estimated taxes</span><span>From your address</span></div>
+<div style="display:flex;justify-content:space-between;font-size:19px;font-weight:600;border-top:1px solid #E0E0E0;padding-top:14px"><span>Total</span><span>USD $213.99</span></div>
+</aside>
+</div>
+</div></div>
+<button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
+<script>
+(function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';
+function set(){document.documentElement.classList.toggle('show-labels',on);b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Hide Shopify labels':'Show Shopify labels';}
+b.addEventListener('click',function(){on=!on;localStorage.setItem('labels',on?'1':'0');set();});set();})();
+</script>
+
+</body>
+</html>
