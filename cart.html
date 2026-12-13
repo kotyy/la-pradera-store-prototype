@@ -19,20 +19,44 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </style>
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
 </head>
 <body>
 <div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins, and prices, weights and answers are sample copy to confirm before launch.</div>
 <div style="background:#3F5A3A;padding:10px 24px;text-align:center;font-size:14px">Ships frozen to the lower 48 · Free shipping over $199 · Order by Dec 17 for Christmas delivery</div>
 <header style="border-bottom:1px solid #3A3530">
-<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
 <a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
 <a href="cart.html" style="font-size:15px;font-weight:600">Cart</a>
 </div>
-</header><main style="max-width:1280px;margin:0 auto;padding:40px 32px 96px;display:flex;flex-direction:column;gap:28px">
+</header><main style="max-width:1280px;margin:0 auto;padding:40px 32px 96px;display:flex;flex-direction:column;gap:28px" class="rpx">
 <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="tag">Cart page</span><span style="font-size:13px;color:#A39C92"><a href="index.html" style="color:#A39C92">Home</a> / Cart</span></div>
-<h1 style="margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:80px;line-height:.92;text-transform:uppercase">Your cart</h1>
-<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start">
+<h1 style="margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:80px;line-height:.92;text-transform:uppercase" class="fs80">Your cart</h1>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start" class="rgap">
 <div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:24px">
 <div style="background:#221F1B;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:10px"><span class="tag">Free shipping bar</span><div style="font-size:15px"><span id="shipmsg"></span></div><div style="height:8px;background:#3A3530;border-radius:999px;overflow:hidden"><div id="bar" style="height:100%;background:#E0632F;border-radius:999px"></div></div></div>
 <div><div id="lines"></div></div>
@@ -50,7 +74,7 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </aside>
 </div>
 </main><footer style="border-top:1px solid #3A3530">
-<div style="max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px">
+<div style="max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px" class="rpx rgap">
 <div style="display:flex;flex-direction:column;gap:10px;max-width:320px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><span style="color:#A39C92;line-height:1.5">Argentine meat from La Pradera, Mendoza. Frozen at the plant, shipped to your door.</span></div>
 <nav aria-label="Shop" style="display:flex;flex-direction:column;gap:10px"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a></nav>
 <nav aria-label="Learn" style="display:flex;flex-direction:column;gap:10px"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Asado guide</a></nav>

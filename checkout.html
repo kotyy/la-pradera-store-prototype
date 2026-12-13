@@ -19,11 +19,35 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </style>
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
 </head>
 <body>
 <div style="background:#FFFFFF;font-family:Inter,system-ui,sans-serif"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: Shopify hosts the real checkout. Only the logo, colors and fonts can be branded.</div>
-<div style="background:#FFFFFF;color:#1A1A1A;font-family:Inter,system-ui,sans-serif;min-height:900px">
-<header style="border-bottom:1px solid #E6E6E6"><div style="max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;color:#171513">Store name</a><a href="cart.html" style="color:#3F5A3A;font-weight:600;font-size:14px">← Back to cart</a></div></header>
+<div style="background:#FFFFFF;color:#1A1A1A;font-family:Inter,system-ui,sans-serif;min-height:900px" class="rmh">
+<header style="border-bottom:1px solid #E6E6E6"><div style="max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap" class="rpx"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;color:#171513">Store name</a><a href="cart.html" style="color:#3F5A3A;font-weight:600;font-size:14px">← Back to cart</a></div></header>
 <div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap">
 <form style="flex:999 1 520px;min-width:0;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px" onsubmit="return false">
 <span class="tag">Shopify checkout (branding only)</span>

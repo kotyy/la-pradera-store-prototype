@@ -21,6 +21,30 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 .card{background:#221F1B;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .stat{font-family:'IBM Plex Mono',monospace;font-size:12px;text-transform:uppercase;color:#A39C92}
 </style>
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
 
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
@@ -30,7 +54,7 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 <div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif">
 <div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins. Cooking times are general guidance; check them with your own recipe tester before launch.</div>
 <header style="border-bottom:1px solid #3A3530">
-<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
 <a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
 <a href="cart.html" style="font-size:15px;font-weight:600">Cart (0)</a>
@@ -40,18 +64,18 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 
 <main style="display:flex;flex-direction:column">
 
-<section style="position:relative;min-height:560px;display:flex;align-items:flex-end">
+<section style="position:relative;min-height:560px;display:flex;align-items:flex-end" class="rmh">
 <img src="images/fire.jpg" alt="A hardwood fire burning down to coals" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
 <div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,21,19,.1) 0%,rgba(23,21,19,.6) 50%,rgba(23,21,19,.95) 100%)"></div>
 <div style="position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 32px 64px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px">
 <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="tag">Blog post template: guide</span><span style="font-size:13px;color:#DCD5CA">Home / Learn / Asado guide</span></div>
 <p class="eyebrow">El asado</p>
-<h1 style="margin:0;max-width:900px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:96px;line-height:.92;text-transform:uppercase">How to run your first asado</h1>
+<h1 style="margin:0;max-width:900px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:96px;line-height:.92;text-transform:uppercase" class="fs96">How to run your first asado</h1>
 <div style="display:flex;flex-wrap:wrap;gap:28px;font-family:'IBM Plex Mono',monospace;font-size:14px;color:#E8D9B5"><span>SERVES 8</span><span>ABOUT 3 HOURS</span><span>FIRE, SALT AND PATIENCE</span></div>
 </div>
 </section>
 
-<section style="max-width:1280px;width:100%;margin:0 auto;padding:64px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px">
+<section style="max-width:1280px;width:100%;margin:0 auto;padding:64px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:48px" class="rpx rpy rgap">
 <div style="flex:1 1 520px;display:flex;flex-direction:column;gap:18px">
 <span class="tag">Rich text: intro</span>
 <p style="margin:0;font-size:21px;line-height:1.55;color:#EFE9DF">An Argentine asado is a slow afternoon, not a quick grill session. The fire burns down to coals, the meat goes on in a set order, and everyone eats in rounds while the asador keeps the grate full.</p>
@@ -68,25 +92,25 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section style="background:#221F1B">
-<div style="max-width:1280px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center" class="rpx rpy rgap">
 <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:22px">
 <span class="tag">Multicolumn: the fire</span>
 <h2 class="h2">1. Build the fire</h2>
-<ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px"><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px">01</span><span><b style="font-size:18px">Pick your fuel</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Hardwood or lump charcoal. Skip lighter fluid; it ends up in the taste.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px">02</span><span><b style="font-size:18px">Burn it down on one side</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Let the fire burn to glowing coals, then shovel them under the grate as you need them.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px">03</span><span><b style="font-size:18px">Use the hand test</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Hold your palm 4 in above the grate. 8 to 10 seconds is low, 5 to 7 is medium, 2 to 3 is high.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px">04</span><span><b style="font-size:18px">Set the grate high</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Most parrillas sit 6 to 8 in above the coals. Brush and oil the bars before the meat goes on.</span></span></li></ol>
+<ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:20px"><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px" class="fs40">01</span><span><b style="font-size:18px">Pick your fuel</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Hardwood or lump charcoal. Skip lighter fluid; it ends up in the taste.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px" class="fs40">02</span><span><b style="font-size:18px">Burn it down on one side</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Let the fire burn to glowing coals, then shovel them under the grate as you need them.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px" class="fs40">03</span><span><b style="font-size:18px">Use the hand test</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Hold your palm 4 in above the grate. 8 to 10 seconds is low, 5 to 7 is medium, 2 to 3 is high.</span></span></li><li style="display:flex;gap:16px;align-items:flex-start"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:40px;line-height:1;color:#E0632F;min-width:44px" class="fs40">04</span><span><b style="font-size:18px">Set the grate high</b><br><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Most parrillas sit 6 to 8 in above the coals. Brush and oil the bars before the meat goes on.</span></span></li></ol>
 </div>
 <img src="images/on_grill.jpg" alt="Short ribs, flank and chorizo on the grill" style="display:block;width:100%;object-fit:cover;flex:1 1 480px;width:auto;min-width:0;aspect-ratio:1/1;border-radius:12px">
 </div>
 </section>
 
-<section style="max-width:1280px;width:100%;margin:0 auto;padding:72px 32px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
+<section style="max-width:1280px;width:100%;margin:0 auto;padding:72px 32px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px" class="rpx rpy">
 <span class="tag">Rich text: timeline table</span>
 <h2 class="h2">2. Cook in rounds</h2>
 <p style="margin:0;max-width:720px;font-size:17px;line-height:1.55;color:#DCD5CA">Salt each cut with coarse salt just before it goes on. Times are from when you light the fire.</p>
-<table class="t"><thead><tr><th scope="col" style="width:10%">Time</th><th scope="col" style="width:22%">On the grill</th><th scope="col" style="width:16%">Heat</th><th scope="col" style="width:52%">Notes</th></tr></thead><tbody><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">0:00</th><td style="font-weight:600">Light the fire</td><td style="color:#DCD5CA">—</td><td style="color:#DCD5CA">Start about 3 hours before you want to eat.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">0:45</th><td style="font-weight:600">Costilla and vacío</td><td style="color:#DCD5CA">Low</td><td style="color:#DCD5CA">Costilla bone side down, vacío fat side down. Salt both first.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:00</th><td style="font-weight:600">Chorizo and morcilla</td><td style="color:#DCD5CA">Medium</td><td style="color:#DCD5CA">Serve the first chorizos in bread as choripán to hold people over.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:15</th><td style="font-weight:600">Provoleta</td><td style="color:#DCD5CA">Medium</td><td style="color:#DCD5CA">A thick round of provolone in a cast-iron pan until it bubbles. Oregano on top.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:45</th><td style="font-weight:600">Flip costilla and vacío</td><td style="color:#DCD5CA">Low to medium</td><td style="color:#DCD5CA">Give the meat side about 20 minutes to brown.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">2:15</th><td style="font-weight:600">Steaks and entraña</td><td style="color:#DCD5CA">High</td><td style="color:#DCD5CA">Push fresh coals under one side. These cook in minutes.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">2:30</th><td style="font-weight:600">Rest, slice, serve</td><td style="color:#DCD5CA">—</td><td style="color:#DCD5CA">Move everything to the cool side. Slice across the grain and bring out the chimichurri.</td></tr></tbody></table>
+<div class="tscroll"><table class="t"><thead><tr><th scope="col" style="width:10%">Time</th><th scope="col" style="width:22%">On the grill</th><th scope="col" style="width:16%">Heat</th><th scope="col" style="width:52%">Notes</th></tr></thead><tbody><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">0:00</th><td style="font-weight:600">Light the fire</td><td style="color:#DCD5CA">—</td><td style="color:#DCD5CA">Start about 3 hours before you want to eat.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">0:45</th><td style="font-weight:600">Costilla and vacío</td><td style="color:#DCD5CA">Low</td><td style="color:#DCD5CA">Costilla bone side down, vacío fat side down. Salt both first.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:00</th><td style="font-weight:600">Chorizo and morcilla</td><td style="color:#DCD5CA">Medium</td><td style="color:#DCD5CA">Serve the first chorizos in bread as choripán to hold people over.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:15</th><td style="font-weight:600">Provoleta</td><td style="color:#DCD5CA">Medium</td><td style="color:#DCD5CA">A thick round of provolone in a cast-iron pan until it bubbles. Oregano on top.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">1:45</th><td style="font-weight:600">Flip costilla and vacío</td><td style="color:#DCD5CA">Low to medium</td><td style="color:#DCD5CA">Give the meat side about 20 minutes to brown.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">2:15</th><td style="font-weight:600">Steaks and entraña</td><td style="color:#DCD5CA">High</td><td style="color:#DCD5CA">Push fresh coals under one side. These cook in minutes.</td></tr><tr><th scope="row" style="font-family:'IBM Plex Mono',monospace;font-weight:500;color:#E0632F">2:30</th><td style="font-weight:600">Rest, slice, serve</td><td style="color:#DCD5CA">—</td><td style="color:#DCD5CA">Move everything to the cool side. Slice across the grain and bring out the chimichurri.</td></tr></tbody></table></div>
 </section>
 
 <section style="background:#3F5A3A">
-<div style="max-width:1280px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center" class="rpx rpy rgap">
 <img src="images/chimichurri.jpg" alt="A bowl of chimichurri on a wooden board" style="display:block;width:100%;object-fit:cover;flex:1 1 440px;width:auto;min-width:0;aspect-ratio:5/4;border-radius:12px">
 <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:16px">
 <span class="tag" style="background:#EFE9DF">Recipe card</span>
@@ -98,14 +122,14 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </div>
 </section>
 
-<section style="max-width:1280px;width:100%;margin:0 auto;padding:72px 32px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px">
+<section style="max-width:1280px;width:100%;margin:0 auto;padding:72px 32px;box-sizing:border-box;display:flex;flex-direction:column;gap:24px" class="rpx rpy">
 <span class="tag">Multicolumn: sides</span>
 <h2 class="h2">4. Keep the sides simple</h2>
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px"><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Ensalada mixta</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Lettuce, tomato and onion with oil, vinegar and salt.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Salsa criolla</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Diced tomato, onion and bell pepper in oil and vinegar.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Provoleta</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Grilled provolone, crisp outside and melted inside.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Bread</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">A crusty loaf for choripán and for the juices on the board.</span></div></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px" class="rg4"><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Ensalada mixta</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Lettuce, tomato and onion with oil, vinegar and salt.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Salsa criolla</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Diced tomato, onion and bell pepper in oil and vinegar.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Provoleta</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">Grilled provolone, crisp outside and melted inside.</span></div><div style="display:flex;flex-direction:column;gap:6px;border-top:2px solid #E0632F;padding-top:14px"><b style="font-size:18px">Bread</b><span style="font-size:15px;line-height:1.5;color:#DCD5CA">A crusty loaf for choripán and for the juices on the board.</span></div></div>
 </section>
 
 <section style="background:#221F1B">
-<div style="max-width:1280px;margin:0 auto;padding:64px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:64px 32px;display:flex;flex-wrap:wrap;gap:40px;align-items:center" class="rpx rpy rgap">
 <img src="images/sliced.jpg" alt="Sliced grilled vacío on a board" style="display:block;width:100%;object-fit:cover;flex:1 1 440px;width:auto;min-width:0;aspect-ratio:5/4;border-radius:12px">
 <div style="flex:1 1 440px;display:flex;flex-direction:column;gap:16px">
 <span class="tag">Image with text</span>
@@ -117,9 +141,9 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 </main>
-<footer style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px">
+<footer style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px" class="rpx rpy">
 <span class="tag">Footer</span>
-<div style="display:flex;flex-wrap:wrap;gap:48px;font-size:14px;line-height:2">
+<div style="display:flex;flex-wrap:wrap;gap:48px;font-size:14px;line-height:2" class="rgap">
 <div style="flex:1 1 280px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><br><span style="color:#A39C92">Argentine meats from Mendoza, shipped frozen across the US.</span></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a><a href="shop.html">Sausages and deli</a><a href="#">Gift cards</a></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Grill guides</a><a href="#">From Mendoza</a></div>

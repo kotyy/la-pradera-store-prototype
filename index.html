@@ -15,6 +15,30 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 .slot{background:#2B2620;color:#A39C92;font-size:13px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;box-sizing:border-box}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px}
 </style>
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
 
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
@@ -27,7 +51,7 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 <div style="background:#3F5A3A;padding:10px 24px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;font-size:14px"><span class="tag">Announcement bar</span><span>Ships frozen to the lower 48 · Free shipping over $199 · Order by Dec 17 for Christmas delivery</span></div>
 
 <header style="border-bottom:1px solid #3A3530">
-<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
 <div style="display:flex;align-items:center;gap:14px"><span class="tag">Header</span><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;letter-spacing:.02em;text-transform:uppercase">Store name</a></div>
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
 <div style="display:flex;gap:8px">
@@ -38,21 +62,21 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </div>
 </header>
 
-<section style="position:relative;min-height:640px;display:flex;align-items:flex-end">
+<section style="position:relative;min-height:640px;display:flex;align-items:flex-end" class="rmh">
 <img src="images/hero.jpg" alt="Steaks, short ribs and chorizo over glowing coals on a parrilla" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><div aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,21,19,.15) 0%,rgba(23,21,19,.55) 45%,rgba(23,21,19,.94) 100%)"></div>
 <div style="position:relative;max-width:1280px;width:100%;margin:0 auto;padding:0 32px 72px;box-sizing:border-box;display:flex;flex-direction:column;gap:20px">
 <span class="tag">Image banner</span>
 <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#E0632F">Mendoza, Argentina → your grill</p>
-<h1 style="margin:0;max-width:820px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:104px;line-height:.92;text-transform:uppercase">The Argentine asado, shipped to your door</h1>
+<h1 style="margin:0;max-width:820px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:104px;line-height:.92;text-transform:uppercase" class="fs104">The Argentine asado, shipped to your door</h1>
 <p style="margin:0;max-width:560px;font-size:19px;line-height:1.5;color:#DCD5CA">Argentine beef, pork, chicken and sausages, vacuum-sealed and frozen at the plant in Mendoza. Everything you need for a proper asado.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px"><a href="shop.html" class="btn" style="background:#E0632F;color:#171513">Shop asado boxes</a><a href="cut-guide.html" class="btn" style="border:1.5px solid #EFE9DF;color:#EFE9DF">Learn the cuts</a></div>
 </div>
 </section>
 
 <section style="background:#221F1B">
-<div style="max-width:1280px;margin:0 auto;padding:28px 32px;display:flex;flex-direction:column;gap:16px">
+<div style="max-width:1280px;margin:0 auto;padding:28px 32px;display:flex;flex-direction:column;gap:16px" class="rpx">
 <span class="tag">Multicolumn (icons)</span>
-<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;font-size:15px;line-height:1.4">
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;font-size:15px;line-height:1.4" class="rg4">
 <div style="display:flex;gap:12px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9FD3A8" stroke-width="1.8"><path d="M3 20l6-10 4 6 3-4 5 8z"></path></svg><span><b>From Mendoza</b><br><span style="color:#A39C92">20+ years, own plant</span></span></div>
 <div style="display:flex;gap:12px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9FD3A8" stroke-width="1.8"><rect x="4" y="5" width="16" height="14" rx="2"></rect><path d="M8 10h8M8 14h5"></path></svg><span><b>Labeled pack</b><br><span style="color:#A39C92">Cut, weight, lot, date</span></span></div>
 <div style="display:flex;gap:12px;align-items:flex-start"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9FD3A8" stroke-width="1.8"><path d="M12 3v18M5 7l14 10M19 7L5 17"></path></svg><span><b>Frozen at the plant</b><br><span style="color:#A39C92">Vacuum-sealed</span></span></div>
@@ -62,10 +86,10 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section style="background:#EFE9DF;color:#171513">
-<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px" class="rpx rpy">
 <span class="tag">Featured collection</span>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px"><h2 class="h2">Asado boxes</h2><a href="shop.html" style="color:#171513;font-weight:600;border-bottom:2px solid #E0632F">See all boxes</a></div>
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px" class="rg3">
 <div style="background:#FFFFFF;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/box_asado.jpg" alt="Asado Box packs in an insulated shipping box" style="display:block;width:100%;object-fit:cover;aspect-ratio:4/3"><div style="padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5C564E">PACK ASADO · SERVES 6 TO 8</span><b style="font-size:20px">The Asado Box</b><span style="font-size:14px;color:#4A453E;line-height:1.4">Short rib, flank and chorizo for a full parrilla.</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$189</span><a href="cart.html" style="min-height:44px;padding:0 18px;border:none;border-radius:6px;background:#E0632F;color:#171513;font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Add to cart</a></div></div></div>
 <div style="background:#FFFFFF;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/box_tasting.jpg" alt="Four premium steaks in labeled vacuum packs" style="display:block;width:100%;object-fit:cover;aspect-ratio:4/3"><div style="padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5C564E">PACK DEGUSTACIÓN</span><b style="font-size:20px">The Tasting Box</b><span style="font-size:14px;color:#4A453E;line-height:1.4">A sampler of premium cuts to find your favorite.</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$219</span><a href="cart.html" style="min-height:44px;padding:0 18px;border:none;border-radius:6px;background:#E0632F;color:#171513;font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Add to cart</a></div></div></div>
 <div style="background:#FFFFFF;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/box_freezer.jpg" alt="Six labeled packs of everyday cuts" style="display:block;width:100%;object-fit:cover;aspect-ratio:4/3"><div style="padding:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5C564E">PACK FREEZER</span><b style="font-size:20px">The Freezer Box</b><span style="font-size:14px;color:#4A453E;line-height:1.4">Everyday cuts to stock up. Subscribe and save.</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$249</span><a href="cart.html" style="min-height:44px;padding:0 18px;border:none;border-radius:6px;background:#E0632F;color:#171513;font-weight:600;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Add to cart</a></div></div></div>
@@ -74,10 +98,10 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section>
-<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px" class="rpx rpy">
 <span class="tag">Collection list</span>
 <h2 class="h2">The full butcher counter</h2>
-<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px">
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px" class="rg6">
 <a href="shop.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/ribeye.jpg" alt="Raw ribeye steak" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b style="font-size:16px">Beef</b><span style="font-size:13px;color:#A39C92;margin-top:-6px">Carne vacuna</span></a>
 <a href="shop.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/bondiola.jpg" alt="Raw pork shoulder steak" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b style="font-size:16px">Pork</b><span style="font-size:13px;color:#A39C92;margin-top:-6px">Cerdo</span></a>
 <a href="shop.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/chicken.jpg" alt="Raw chicken breasts" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b style="font-size:16px">Chicken</b><span style="font-size:13px;color:#A39C92;margin-top:-6px">Pollo</span></a>
@@ -89,7 +113,7 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section style="background:#221F1B">
-<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:48px;align-items:center" class="rpx rpy rgap">
 <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:18px">
 <span class="tag">Image with text</span>
 <h2 class="h2">Know your cuts</h2>
@@ -102,7 +126,7 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section>
-<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:center" class="rpx rpy rgap">
 <img src="images/landscape.jpg" alt="Vineyards below the snow-capped Andes in Mendoza" style="display:block;width:100%;object-fit:cover;flex:1 1 460px;width:auto;min-width:0;aspect-ratio:4/3;border-radius:12px">
 <div style="flex:1 1 460px;display:flex;flex-direction:column;gap:18px">
 <span class="tag">Image with text</span>
@@ -115,22 +139,22 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section style="background:#3F5A3A">
-<div style="max-width:1280px;margin:0 auto;padding:64px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="max-width:1280px;margin:0 auto;padding:64px 32px;display:flex;flex-direction:column;gap:28px" class="rpx rpy">
 <span class="tag">Multicolumn (steps)</span>
 <h2 class="h2">How it works</h2>
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px">
-<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5">01</span><b style="font-size:19px">Pick your asado</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">A ready box or your own cuts. One time or on a schedule.</span></div>
-<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5">02</span><b style="font-size:19px">It ships frozen</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">Insulated box with dry ice, delivered in [N] days.</span></div>
-<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5">03</span><b style="font-size:19px">Thaw and light the fire</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">Our grill guides walk you through a first asado.</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px" class="rg3">
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5" class="fs56">01</span><b style="font-size:19px">Pick your asado</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">A ready box or your own cuts. One time or on a schedule.</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5" class="fs56">02</span><b style="font-size:19px">It ships frozen</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">Insulated box with dry ice, delivered in [N] days.</span></div>
+<div style="display:flex;flex-direction:column;gap:8px"><span style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:56px;color:#E8D9B5" class="fs56">03</span><b style="font-size:19px">Thaw and light the fire</b><span style="font-size:15px;line-height:1.5;color:#E3E8DF">Our grill guides walk you through a first asado.</span></div>
 </div>
 </div>
 </section>
 
 <section>
-<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px" class="rpx rpy">
 <span class="tag">Blog posts</span>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px"><h2 class="h2">From the parrilla</h2><a href="asado-guide.html" style="color:#E0632F;font-weight:600">All guides</a></div>
-<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px" class="rg3">
 <a href="asado-guide.html" style="display:flex;flex-direction:column;gap:12px"><img src="images/fire.jpg" alt="A hardwood fire burning down to coals" style="display:block;width:100%;object-fit:cover;aspect-ratio:3/2;border-radius:8px"><b style="font-size:18px">How to run your first asado</b></a>
 <a href="asado-guide.html" style="display:flex;flex-direction:column;gap:12px"><img src="images/chimichurri.jpg" alt="A bowl of chimichurri" style="display:block;width:100%;object-fit:cover;aspect-ratio:3/2;border-radius:8px"><b style="font-size:18px">Real chimichurri, five ingredients</b></a>
 <a href="asado-guide.html" style="display:flex;flex-direction:column;gap:12px"><img src="images/sliced.jpg" alt="Sliced grilled flank on a cutting board" style="display:block;width:100%;object-fit:cover;aspect-ratio:3/2;border-radius:8px"><b style="font-size:18px">Grilling vacío low and slow</b></a>
@@ -140,15 +164,15 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 </section>
 
 <section style="background:#E0632F;color:#171513">
-<div style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between" class="rpx rpy">
 <div style="display:flex;flex-direction:column;gap:10px;flex:1 1 420px"><span class="tag" style="background:#171513;color:#9FD3A8">Email signup</span><h2 class="h2">Get the asado guide</h2><span style="font-size:16px">Plus [OFFER] on your first order.</span></div>
 <form style="display:flex;flex-wrap:wrap;gap:10px;flex:1 1 420px"><label for="em" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" placeholder="Your email" style="flex:1 1 240px;min-height:48px;padding:0 16px;border:2px solid #171513;border-radius:6px;background:#EFE9DF;font-size:15px"><button type="button" class="btn" style="border:none;background:#171513;color:#EFE9DF;cursor:pointer">Sign up</button></form>
 </div>
 </section>
 
-<footer style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px">
+<footer style="max-width:1280px;margin:0 auto;padding:56px 32px;display:flex;flex-direction:column;gap:24px" class="rpx rpy">
 <span class="tag">Footer</span>
-<div style="display:flex;flex-wrap:wrap;gap:48px;font-size:14px;line-height:2">
+<div style="display:flex;flex-wrap:wrap;gap:48px;font-size:14px;line-height:2" class="rgap">
 <div style="flex:1 1 280px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><br><span style="color:#A39C92">Argentine meats from Mendoza, shipped frozen across the US.</span></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a><a href="shop.html">Sausages and deli</a><a href="#">Gift cards</a></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Grill guides</a><a href="#">From Mendoza</a></div>
