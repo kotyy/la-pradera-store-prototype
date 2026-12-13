@@ -35,3 +35,9 @@ Open `index.html` in a browser. No build step or server is needed.
 - **Build a box:** `box.html` lets shoppers pick 6 to 10 packs with 10% off the box.
 - **Brand options:** `brand.html` shows three name and logo directions. Koty chose Corte & Leña on Dec 13, and it now replaces the "Store name" placeholder.
 - **Spanish:** the Español button in the header switches every page to Spanish and remembers the choice. Translations live in `es.js`.
+
+## For the client presentation
+
+- `present.html`: short presentation (research, brand, page map, next steps)
+- `plan.html`: Shopify build plan with apps and monthly costs
+- **Demo mode** button (bottom right) hides the mockup notes while presenting

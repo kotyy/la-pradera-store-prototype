@@ -21,6 +21,8 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 <script src="app.js"></script>
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>.demo .mocknote{display:none!important}.demo .tag{display:none!important}.demo #labeltoggle{display:none!important}.demo [data-demo-btn]{bottom:16px!important;opacity:.55}</style>
 <style>
 /* responsive */
 img,svg{max-width:100%}
@@ -47,9 +49,9 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
-<div style="background:#FFFFFF;font-family:Inter,system-ui,sans-serif"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: Shopify hosts the real checkout. Only the logo, colors and fonts can be branded.</div>
+<div style="background:#FFFFFF;font-family:Inter,system-ui,sans-serif"><div class="mocknote" style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: Shopify hosts the real checkout. Only the logo, colors and fonts can be branded.</div>
 <div style="background:#FFFFFF;color:#1A1A1A;font-family:Inter,system-ui,sans-serif;min-height:900px" class="rmh">
-<header style="border-bottom:1px solid #E6E6E6"><div style="max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap" class="rpx"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;color:#171513">Corte &amp; Leña</a><a href="cart.html" style="color:#3F5A3A;font-weight:600;font-size:14px">← Back to cart</a><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #D9D9D9;border-radius:999px;background:transparent;color:#1A1A1A;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button></div></header>
+<header style="border-bottom:1px solid #E6E6E6"><div style="max-width:1120px;margin:0 auto;padding:20px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap" class="rpx"><a href="index.html" style="display:inline-flex;align-items:center;gap:10px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;color:#171513"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 64 64" style="flex:none"><rect x="10" y="10" width="44" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="4"></rect><path d="M14 50L50 14" stroke="#E0632F" stroke-width="5" stroke-linecap="round"></path><circle cx="24" cy="40" r="5" fill="#E8A33D"></circle></svg><span>Corte &amp; Leña</span></a><a href="cart.html" style="color:#3F5A3A;font-weight:600;font-size:14px">← Back to cart</a><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #D9D9D9;border-radius:999px;background:transparent;color:#1A1A1A;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button></div></header>
 <div style="max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap">
 <form style="flex:999 1 520px;min-width:0;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;gap:28px" onsubmit="return false">
 <span class="tag">Shopify checkout (branding only)</span>
@@ -79,6 +81,7 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 </aside>
 </div>
 </div></div>
+<button type="button" data-demo-btn aria-pressed="false" style="position:fixed;right:16px;bottom:68px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #E8A33D;background:#171513;color:#E8A33D;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Demo mode</button>
 <button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
 <script>
 (function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';

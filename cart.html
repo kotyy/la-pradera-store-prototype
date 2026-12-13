@@ -21,6 +21,8 @@ a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
 <script src="app.js"></script>
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>.demo .mocknote{display:none!important}.demo .tag{display:none!important}.demo #labeltoggle{display:none!important}.demo [data-demo-btn]{bottom:16px!important;opacity:.55}</style>
 <style>
 /* responsive */
 img,svg{max-width:100%}
@@ -47,11 +49,11 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 </style>
 </head>
 <body>
-<div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins, and prices, weights and answers are sample copy to confirm before launch.</div>
+<div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><div class="mocknote" style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins, and prices, weights and answers are sample copy to confirm before launch.</div>
 <div style="background:#3F5A3A;padding:10px 24px;text-align:center;font-size:14px">Ships frozen to the lower 48 · Free shipping over $199 · Order by Dec 17 for Christmas delivery</div>
 <header style="border-bottom:1px solid #3A3530">
 <div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
-<a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Corte &amp; Leña</a>
+<a href="index.html" style="display:inline-flex;align-items:center;gap:10px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 64 64" style="flex:none"><rect x="10" y="10" width="44" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="4"></rect><path d="M14 50L50 14" stroke="#E0632F" stroke-width="5" stroke-linecap="round"></path><circle cx="24" cy="40" r="5" fill="#E8A33D"></circle></svg><span>Corte &amp; Leña</span></a>
 <nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html#boxes">Asado boxes</a><a href="shop.html#beef">Beef</a><a href="shop.html#pork">Pork</a><a href="shop.html#chicken">Chicken</a><a href="shop.html#deli">Sausages &amp; deli</a><a href="shop.html#burgers">Burgers &amp; milanesas</a><a href="box.html">Build a box</a><a href="cut-guide.html">Cut guide</a></nav>
 <div style="display:flex;gap:12px;align-items:center"><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #5A534B;border-radius:999px;background:transparent;color:#EFE9DF;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button><a href="cart.html" data-cart-label style="font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Cart (0)</a></div>
 </div>
@@ -77,11 +79,12 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 </aside></div>
 </main><footer style="border-top:1px solid #3A3530">
 <div style="max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px" class="rpx rgap">
-<div style="display:flex;flex-direction:column;gap:10px;max-width:320px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Corte &amp; Leña</a><span style="color:#A39C92;line-height:1.5">Argentine meat from La Pradera, Mendoza. Frozen at the plant, shipped to your door.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;max-width:320px"><a href="index.html" style="display:inline-flex;align-items:center;gap:10px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 64 64" style="flex:none"><rect x="10" y="10" width="44" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="4"></rect><path d="M14 50L50 14" stroke="#E0632F" stroke-width="5" stroke-linecap="round"></path><circle cx="24" cy="40" r="5" fill="#E8A33D"></circle></svg><span>Corte &amp; Leña</span></a><span style="color:#A39C92;line-height:1.5">Argentine meat from La Pradera, Mendoza. Frozen at the plant, shipped to your door.</span></div>
 <nav aria-label="Shop" style="display:flex;flex-direction:column;gap:10px"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a></nav>
 <nav aria-label="Learn" style="display:flex;flex-direction:column;gap:10px"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Asado guide</a></nav>
 </div>
 </footer></div>
+<button type="button" data-demo-btn aria-pressed="false" style="position:fixed;right:16px;bottom:68px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #E8A33D;background:#171513;color:#E8A33D;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Demo mode</button>
 <button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
 <script>
 (function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';

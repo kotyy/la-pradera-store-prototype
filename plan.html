@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopify build plan · Corte &amp; Leña prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#171513}
+a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#171513;background:#9FD3A8;padding:3px 8px;border-radius:4px;align-self:flex-start}
+.h2{margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#545454;flex:1 1 200px}
+.field input,.field select{min-height:46px;border:1px solid #D9D9D9;border-radius:6px;padding:0 12px;font-size:15px;color:#1A1A1A;background:#fff;font-family:inherit}
+</style>
+<script src="es.js"></script>
+<script src="app.js"></script>
+<style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>.demo .mocknote{display:none!important}.demo .tag{display:none!important}.demo #labeltoggle{display:none!important}.demo [data-demo-btn]{bottom:16px!important;opacity:.55}</style>
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
+</head>
+<body>
+<div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><main style="max-width:1080px;margin:0 auto;padding:56px 32px 96px;display:flex;flex-direction:column;gap:28px" class="rpx rpy">
+<a href="present.html" style="color:#A39C92;font-size:14px">← Presentation</a><span style="display:inline-flex;align-items:center;gap:12px;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:30px;text-transform:uppercase"><svg aria-hidden="true" width="33" height="33" viewBox="0 0 64 64" style="flex:none"><rect x="10" y="10" width="44" height="44" rx="6" fill="none" stroke="currentColor" stroke-width="4"></rect><path d="M14 50L50 14" stroke="#E0632F" stroke-width="5" stroke-linecap="round"></path><circle cx="24" cy="40" r="5" fill="#E8A33D"></circle></svg><span>Corte &amp; Leña</span></span>
+<h1 style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;margin:0;font-size:80px" class="fs56 fs80">Shopify build plan</h1>
+<p style="margin:0;max-width:760px;font-size:18px;line-height:1.6;color:#DCD5CA">How each feature in the prototype would be built in a real Shopify store, and what it costs. Prices are as listed on each app's page in December 2026 and can change.</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 220px;background:#221F1B;border-radius:12px;padding:22px"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E0632F">Monthly to start</p><b style="font-family:'IBM Plex Mono',monospace;font-size:36px">$54 to $83</b><p style="margin:8px 0 0;color:#A39C92;font-size:14px">Shopify Basic, Flare and Easify once box sales pass $500. Before card fees.</p></div>
+<div style="flex:1 1 220px;background:#221F1B;border-radius:12px;padding:22px"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E0632F">One time</p><b style="font-family:'IBM Plex Mono',monospace;font-size:36px">$0 to ~$300</b><p style="margin:8px 0 0;color:#A39C92;font-size:14px">Free Dawn theme, or a paid theme.</p></div>
+<div style="flex:1 1 220px;background:#221F1B;border-radius:12px;padding:22px"><p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E0632F">Still to quote</p><b style="font-size:24px">Frozen shipping</b><p style="margin:8px 0 0;color:#A39C92;font-size:14px">Cold-chain fulfillment partner, dry ice and boxes.</p></div></div>
+<table class="t" style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.5"><thead><tr style="text-align:left;color:#A39C92;font-size:13px;text-transform:uppercase;letter-spacing:.06em"><th style="padding:10px 12px;border-bottom:1px solid #5A534B">Feature</th><th style="padding:10px 12px;border-bottom:1px solid #5A534B">How</th><th style="padding:10px 12px;border-bottom:1px solid #5A534B">Cost</th></tr></thead><tbody><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Store and checkout</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Shopify Basic</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">$39 a month, or $29 a month paid yearly. Cards cost 2.9% + 30¢ online.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Look and feel</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Dawn theme, customized to the prototype</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free. A paid theme instead is a one-time cost, typically about $300.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Product pages, shop filters, cart, cut and asado guides</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Built into the theme, with guides as Shopify pages</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Build a box</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Easify Box Bundle Builder (5.0 stars, 325 reviews)</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free until box sales reach $500 a month, then $29 a month up to $5,000.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Subscribe and save</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Shopify Subscriptions (3.8 stars, 948 reviews)</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free. Recharge is the upgrade later, at $149 a month plus 1.5% + 20¢ per order.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Spanish version</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Shopify Translate &amp; Adapt</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free, with automatic translation for up to 2 languages.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Delivery day picker, Monday to Wednesday shipping, order cutoffs</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Flare: Delivery Date Picker, Organised plan (4.9 stars, 122 reviews)</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">$15 a month, or $135 a year.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Product reviews</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">Judge.me (start free, add reviews only once real ones exist)</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Free, or $15 a month for the Awesome plan.</td></tr><tr><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top"><b>Frozen shipping</b></td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top">A cold-chain fulfillment partner with dry ice</td><td style="padding:14px 12px;border-bottom:1px solid #3A3530;vertical-align:top;color:#DCD5CA">Needs a quote. Usually the largest cost after the meat itself.</td></tr></tbody></table>
+<div style="display:flex;flex-direction:column;gap:8px"><b>When to upgrade</b><p style="margin:0;color:#DCD5CA;line-height:1.6">Shopify Grow ($79 a month paid yearly) lowers card fees to 2.7% + 30¢, which pays off once sales pass roughly $25,000 a month (comparing both plans paid yearly). Recharge is worth it once subscriptions become a large share of orders.</p></div>
+<div style="display:flex;flex-direction:column;gap:8px"><b>Sources</b><ul style="margin:0;padding-left:20px;line-height:1.8;font-size:14px"><li><a href="https://shopify.com/pricing" style="color:#E0632F">shopify.com/pricing</a></li><li><a href="https://shopthemedetector.com/shopify-statistics/theme-pricing" style="color:#E0632F">shopthemedetector.com/shopify-statistics/theme-pricing</a></li><li><a href="https://apps.shopify.com/easify-box-builder" style="color:#E0632F">apps.shopify.com/easify-box-builder</a></li><li><a href="https://apps.shopify.com/shopify-subscriptions" style="color:#E0632F">apps.shopify.com/shopify-subscriptions</a></li><li><a href="https://apps.shopify.com/translate-and-adapt" style="color:#E0632F">apps.shopify.com/translate-and-adapt</a></li><li><a href="https://apps.shopify.com/flare" style="color:#E0632F">apps.shopify.com/flare</a></li><li><a href="https://judge.me/pricing" style="color:#E0632F">judge.me/pricing</a></li></ul></div>
+</main></div>
+<button type="button" data-demo-btn aria-pressed="false" style="position:fixed;right:16px;bottom:68px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #E8A33D;background:#171513;color:#E8A33D;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Demo mode</button>
+<button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
+<script>
+(function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';
+function set(){document.documentElement.classList.toggle('show-labels',on);b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Hide Shopify labels':'Show Shopify labels';}
+b.addEventListener('click',function(){on=!on;localStorage.setItem('labels',on?'1':'0');set();});set();})();
+</script>
+
+</body>
+</html>

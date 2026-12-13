@@ -17,6 +17,14 @@ function count(c){return c.reduce(function(s,l){return s+l.qty;},0);}
 function updateCount(){var n=count(load());
   document.querySelectorAll('[data-cart-count]').forEach(function(e){e.textContent=n;e.style.display=n?'':'none';});
   document.querySelectorAll('[data-cart-label]').forEach(function(e){e.textContent=T('Cart')+' ('+n+')';});}
+/* demo mode */
+var DK='lp_demo';function demo(){return localStorage.getItem(DK)==='1';}
+var DEMO={"Plus [OFFER] on your first order.":"Plus 10% off your first order.",
+"Insulated box with dry ice, delivered in [N] days.":"Insulated box with dry ice, delivered in 2 days.",
+"Yes. The cattle are raised on open pasture in Argentina, which gives the beef its lean, deep flavor. [Confirm with La Pradera how the cattle are finished before launch.]":"Yes. The cattle are raised on open pasture in Argentina, which gives the beef its lean, deep flavor."};
+function D(s){if(!demo())return s;var k=s.trim();return DEMO[k]!=null?s.replace(k,DEMO[k]):s;}
+function applyDemo(){var on=demo();document.documentElement.classList.toggle('demo',on);
+  document.querySelectorAll('[data-demo-btn]').forEach(function(b){b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Show mockup notes':'Demo mode';});}
 /* language */
 var ES=window.LP_ES||{},PAT=window.LP_ES_PATTERNS||[];
 function lang(){return localStorage.getItem(LK)||'en';}
@@ -24,16 +32,17 @@ function T(s){if(lang()!=='es')return s;var k=s.trim();if(ES[k]!=null)return s.r
   for(var i=0;i<PAT.length;i++){var m=k.match(PAT[i][0]);if(m)return s.replace(k,PAT[i][1].replace(/\$(\d)/g,function(_,d){var g=m[+d]||"";return ES[g]!=null?ES[g]:g;}));}return s;}
 function applyLang(root){var es=lang()==='es';document.documentElement.lang=es?'es':'en';
   var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode&&n.parentNode.nodeName;return (p==='SCRIPT'||p==='STYLE')?2:1;}});
-  var n;while((n=w.nextNode())){if(!/[A-Za-z]/.test(n.nodeValue))continue;if(n._en==null)n._en=n.nodeValue;n.nodeValue=es?T(n._en):n._en;}
+  var n;while((n=w.nextNode())){if(!/[A-Za-z]/.test(n.nodeValue))continue;if(n._en==null)n._en=n.nodeValue;var src=D(n._en);n.nodeValue=es?T(src):src;}
   (root||document).querySelectorAll('[placeholder],[aria-label]').forEach(function(e){['placeholder','aria-label'].forEach(function(a){var v=e.getAttribute(a);if(v==null)return;if(e['_en_'+a]==null)e['_en_'+a]=v;e.setAttribute(a,es?T(e['_en_'+a]):e['_en_'+a]);});});
   document.querySelectorAll('[data-lang-btn]').forEach(function(b){b.textContent=es?'English':'Español';b.setAttribute('aria-label',es?'Switch to English':'Cambiar a español');});}
 function toggleLang(){localStorage.setItem(LK,lang()==='es'?'en':'es');applyLang();updateCount();}
 window.LP={products:PRODUCTS,by:BY,load:load,save:save,add:add,setQty:setQty,subtotal:subtotal,count:count,money:money,T:T,applyLang:applyLang,updateCount:updateCount,FREE:199,SHIP:24.99};
 document.addEventListener('click',function(e){
+  var dm=e.target.closest('[data-demo-btn]');if(dm){localStorage.setItem(DK,demo()?'0':'1');applyDemo();applyLang();return;}
   var b=e.target.closest('[data-lang-btn]');if(b){e.preventDefault();toggleLang();return;}
   var a=e.target.closest('[data-add]');if(a){e.preventDefault();var q=1,qi=document.getElementById('qty');if(qi&&a.hasAttribute('data-use-qty'))q=Math.max(1,parseInt(qi.value,10)||1);
     add(a.getAttribute('data-add'),q);location.href=a.getAttribute('href')||'cart.html';}
 });
-document.addEventListener('DOMContentLoaded',function(){updateCount();applyLang();
+document.addEventListener('DOMContentLoaded',function(){updateCount();applyDemo();applyLang();
   if(location.hash&&document.querySelector('[data-filter="'+location.hash.slice(1)+'"]'))document.querySelector('[data-filter="'+location.hash.slice(1)+'"]').click();});
 })();
