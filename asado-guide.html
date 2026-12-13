@@ -48,6 +48,8 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<script src="es.js"></script>
+<script src="app.js"></script>
 </head>
 <body>
 
@@ -56,8 +58,8 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <header style="border-bottom:1px solid #3A3530">
 <div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
 <a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
-<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
-<a href="cart.html" style="font-size:15px;font-weight:600">Cart (0)</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html#boxes">Asado boxes</a><a href="shop.html#beef">Beef</a><a href="shop.html#pork">Pork</a><a href="shop.html#chicken">Chicken</a><a href="shop.html#deli">Sausages &amp; deli</a><a href="shop.html#burgers">Burgers &amp; milanesas</a><a href="box.html">Build a box</a><a href="cut-guide.html">Cut guide</a></nav>
+<div style="display:flex;gap:12px;align-items:center"><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #5A534B;border-radius:999px;background:transparent;color:#EFE9DF;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button><a href="cart.html" data-cart-label style="font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Cart (0)</a></div>
 </div>
 </header>
 
@@ -87,7 +89,7 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <p style="margin:0;font-size:15px;color:#DCD5CA">Plan about 1 lb of raw meat per adult.</p>
 <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.45">
 <li>1 Asado Box (costilla, vacío, entraña, chorizo)</li><li>2 steaks: ojo de bife or bife de chorizo</li><li>Morcilla, if you like blood sausage</li><li>Provolone for provoleta</li><li>Parsley, garlic and oregano for chimichurri</li></ul>
-<a href="cart.html" class="btn" style="background:#E0632F;color:#171513;margin-top:6px">Add the Asado Box · $189</a>
+<a href="cart.html" data-add="asado-box" class="btn" style="background:#E0632F;color:#171513;margin-top:6px">Add the Asado Box · $189</a>
 </aside>
 </section>
 
@@ -145,7 +147,7 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <span class="tag">Footer</span>
 <div style="display:flex;flex-wrap:wrap;gap:48px;font-size:14px;line-height:2" class="rgap">
 <div style="flex:1 1 280px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><br><span style="color:#A39C92">Argentine meats from Mendoza, shipped frozen across the US.</span></div>
-<div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a><a href="shop.html">Sausages and deli</a><a href="#">Gift cards</a></div>
+<div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Shop</b><a href="shop.html#boxes">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a><a href="shop.html">Sausages and deli</a><a href="#">Gift cards</a></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Grill guides</a><a href="#">From Mendoza</a></div>
 <div style="flex:0 1 160px;display:flex;flex-direction:column"><b>Help</b><a href="#">Shipping</a><a href="#">Thawing and storage</a><a href="#">Contact</a></div>
 </div>

@@ -46,6 +46,8 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 
 <style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
 
+<script src="es.js"></script>
+<script src="app.js"></script>
 </head>
 <body>
 
@@ -55,8 +57,8 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <header style="border-bottom:1px solid #3A3530">
 <div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
 <a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
-<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork</a><a href="shop.html">Chicken</a><a href="shop.html">Sausages &amp; deli</a><a href="shop.html">Burgers &amp; milanesas</a><a href="cut-guide.html">Cut guide</a></nav>
-<a href="cart.html" style="font-size:15px;font-weight:600">Cart (0)</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html#boxes">Asado boxes</a><a href="shop.html#beef">Beef</a><a href="shop.html#pork">Pork</a><a href="shop.html#chicken">Chicken</a><a href="shop.html#deli">Sausages &amp; deli</a><a href="shop.html#burgers">Burgers &amp; milanesas</a><a href="box.html">Build a box</a><a href="cut-guide.html">Cut guide</a></nav>
+<div style="display:flex;gap:12px;align-items:center"><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #5A534B;border-radius:999px;background:transparent;color:#EFE9DF;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button><a href="cart.html" data-cart-label style="font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Cart (0)</a></div>
 </div>
 </header>
 
@@ -97,7 +99,7 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <div style="display:flex;gap:12px">
 <label for="qty" style="position:absolute;left:-9999px">Quantity</label>
 <input id="qty" type="number" value="1" min="1" style="width:84px;min-height:52px;border:1.5px solid #5A534B;border-radius:8px;background:transparent;color:#EFE9DF;font-size:16px;text-align:center">
-<a href="cart.html" style="flex:1;min-height:52px;border:none;border-radius:8px;background:#E0632F;color:#171513;font-weight:600;font-size:16px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Add to cart</a>
+<a href="cart.html" data-add="asado-box" data-use-qty style="flex:1;min-height:52px;border:none;border-radius:8px;background:#E0632F;color:#171513;font-weight:600;font-size:16px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Add to cart</a>
 </div>
 
 <div style="background:#221F1B;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45;color:#DCD5CA">
@@ -157,10 +159,10 @@ nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
 <span class="tag">Related products</span>
 <h2 class="h2">Complete the asado</h2>
 <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px" class="rg4">
-<a href="product.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/lomo.jpg" alt="Raw tenderloin" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>Lomo (tenderloin)</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$64 · 2 lb</span></a>
-<a href="product.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/cuadril.jpg" alt="Raw rump with fat cap" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>Cuadril (rump)</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$42 · 2 lb</span></a>
-<a href="product.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/box_tasting.jpg" alt="The Tasting Box" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>The Tasting Box</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$219</span></a>
-<a href="product.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/box_freezer.jpg" alt="The Freezer Box" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>The Freezer Box</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$249</span></a>
+<a href="product-tenderloin.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/lomo.jpg" alt="Raw tenderloin" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>Lomo (tenderloin)</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$64 · 2 lb</span></a>
+<a href="product-rump.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/cuadril.jpg" alt="Raw rump with fat cap" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>Cuadril (rump)</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$42 · 2 lb</span></a>
+<a href="product-tasting-box.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/box_tasting.jpg" alt="The Tasting Box" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>The Tasting Box</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$219</span></a>
+<a href="product-freezer-box.html" style="display:flex;flex-direction:column;gap:10px"><img src="images/box_freezer.jpg" alt="The Freezer Box" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><b>The Freezer Box</b><span style="font-family:'IBM Plex Mono',monospace;color:#A39C92">$249</span></a>
 </div>
 </section>
 

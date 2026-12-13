@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Tasting Box · Store name prototype</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#171513}
+a{color:#EFE9DF;text-decoration:none}a:hover{color:#E0632F}
+.tag{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#171513;background:#9FD3A8;padding:3px 8px;border-radius:4px;align-self:flex-start}
+.h2{margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:44px;line-height:1;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;font-size:15px}
+.field{display:flex;flex-direction:column;gap:6px;font-size:13px;color:#545454;flex:1 1 200px}
+.field input,.field select{min-height:46px;border:1px solid #D9D9D9;border-radius:6px;padding:0 12px;font-size:15px;color:#1A1A1A;background:#fff;font-family:inherit}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #5A534B;background:transparent;color:#EFE9DF;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}.chip[aria-pressed=true]{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #E0632F;background:#E0632F;color:#171513;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+.qbtn{width:44px;height:44px;border:1.5px solid #5A534B;border-radius:6px;background:transparent;color:#EFE9DF;font-size:18px;cursor:pointer}
+</style>
+<script src="es.js"></script>
+<script src="app.js"></script>
+<style>.tag{display:none!important}.show-labels .tag{display:inline-block!important}</style>
+
+<style>
+/* responsive */
+img,svg{max-width:100%}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}
+@media (max-width:900px){
+.rg3,.rg4,.rg5,.rg6{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.fs104,.fs96{font-size:72px!important}.fs80{font-size:64px!important}.fs56{font-size:46px!important}
+.rpx{padding-left:24px!important;padding-right:24px!important}
+.rgap{gap:36px!important}
+}
+@media (max-width:600px){
+.rg3,.rg4{grid-template-columns:minmax(0,1fr)!important}
+.rg5,.rg6,.rgauto{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+.fs104,.fs96{font-size:54px!important}.fs80{font-size:48px!important}.fs56{font-size:38px!important}
+.fs48{font-size:36px!important}.fs44,.h2{font-size:34px!important}.fs40{font-size:32px!important}
+.rpx{padding-left:20px!important;padding-right:20px!important}
+.rpy{padding-top:48px!important;padding-bottom:48px!important}
+.rmh{min-height:460px!important}
+.rgap{gap:28px!important}
+nav[aria-label="Main"]{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+nav[aria-label="Main"] a{display:inline-flex;align-items:center;min-height:44px}
+.t{min-width:520px}
+}
+</style>
+</head>
+<body>
+<div style="background:#171513;color:#EFE9DF;font-family:Inter,system-ui,sans-serif;min-height:100vh"><div style="background:#E8A33D;color:#171513;padding:8px 24px;text-align:center;font-size:13px;font-weight:600">Mockup: photos are simulated stand-ins, and prices, weights and answers are sample copy to confirm before launch.</div>
+<div style="background:#3F5A3A;padding:10px 24px;text-align:center;font-size:14px">Ships frozen to the lower 48 · Free shipping over $199 · Order by Dec 17 for Christmas delivery</div>
+<header style="border-bottom:1px solid #3A3530">
+<div style="max-width:1280px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between" class="rpx">
+<a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:32px;text-transform:uppercase">Store name</a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;gap:20px;font-size:15px;font-weight:500"><a href="shop.html#boxes">Asado boxes</a><a href="shop.html#beef">Beef</a><a href="shop.html#pork">Pork</a><a href="shop.html#chicken">Chicken</a><a href="shop.html#deli">Sausages &amp; deli</a><a href="shop.html#burgers">Burgers &amp; milanesas</a><a href="box.html">Build a box</a><a href="cut-guide.html">Cut guide</a></nav>
+<div style="display:flex;gap:12px;align-items:center"><button type="button" data-lang-btn style="min-height:44px;padding:0 14px;border:1.5px solid #5A534B;border-radius:999px;background:transparent;color:#EFE9DF;font:600 14px Inter,system-ui,sans-serif;cursor:pointer">Español</button><a href="cart.html" data-cart-label style="font-size:15px;font-weight:600;min-height:44px;display:inline-flex;align-items:center">Cart (0)</a></div>
+</div>
+</header><main style="max-width:1280px;margin:0 auto;padding:32px 32px 96px;display:flex;flex-direction:column;gap:72px" class="rpx rgap">
+<section style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="tag">Product information</span><span style="font-size:13px;color:#A39C92"><a href="index.html" style="color:#A39C92">Home</a> / <a href="shop.html#boxes" style="color:#A39C92">Asado boxes</a> / The Tasting Box</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start" class="rgap">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:12px"><img src="images/box_tasting.jpg" alt="Pack Degustación, The Tasting Box" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:10px"><div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px"><img src="images/ribeye.jpg" alt="" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><img src="images/strip.jpg" alt="" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><img src="images/lomo.jpg" alt="" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"><img src="images/cuadril.jpg" alt="" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1;border-radius:8px"></div></div>
+<div style="flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#E0632F">Pack Degustación · Mendoza, Argentina</p>
+<h1 style="margin:0;font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:80px;line-height:.92;text-transform:uppercase" class="fs80">The Tasting Box</h1>
+<p style="margin:0;font-size:18px;line-height:1.5;color:#DCD5CA">Ribeye, NY strip, tenderloin and rump, each labeled, so you can taste them side by side and find your favorite.</p>
+<div style="display:flex;gap:16px;align-items:baseline;flex-wrap:wrap"><span style="font-family:'IBM Plex Mono',monospace;font-size:32px;font-weight:500">$219</span><span style="font-size:15px;color:#A39C92">4 premium cuts · about 5 lb</span></div>
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><label for="qty" style="font-size:14px;font-weight:600">Quantity</label><input id="qty" type="number" value="1" min="1" style="width:80px;min-height:48px;border:1.5px solid #5A534B;border-radius:6px;background:transparent;color:#EFE9DF;font-size:16px;padding:0 12px;font-family:inherit"><a href="cart.html" data-add="tasting-box" data-use-qty class="btn" style="background:#E0632F;color:#171513;flex:1 1 200px">Add to cart</a></div>
+<div style="background:#221F1B;border-radius:10px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;font-size:15px"><span>Ships frozen with dry ice · Free shipping over $199</span><span>Arrived thawed or damaged? We replace it, no return needed.</span></div>
+<a href="box.html" style="color:#E0632F;font-weight:600">Or add it to a box you build yourself →</a>
+</div></div></section>
+<section style="display:flex;flex-direction:column;gap:24px"><span class="tag">Related products</span><h2 class="h2">Goes well with</h2>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px" class="rg4"><a href="product.html" data-cat="boxes" class="pcard" style="background:#221F1B;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/box_asado.jpg" alt="Pack Asado, The Asado Box" loading="lazy" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1"><div style="padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#E0632F">Pack Asado</span><b style="font-size:18px">The Asado Box</b><span style="font-size:14px;color:#A39C92">Serves 6 to 8 · about 7.5 lb</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$189</span><span style="font-size:14px;font-weight:600;color:#E0632F">View →</span></div></div></a><a href="product-freezer-box.html" data-cat="boxes" class="pcard" style="background:#221F1B;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/box_freezer.jpg" alt="Pack Freezer, The Freezer Box" loading="lazy" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1"><div style="padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#E0632F">Pack Freezer</span><b style="font-size:18px">The Freezer Box</b><span style="font-size:14px;color:#A39C92">Everyday cuts · about 10 lb</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$249</span><span style="font-size:14px;font-weight:600;color:#E0632F">View →</span></div></div></a><a href="product-chorizo.html" data-cat="deli" class="pcard" style="background:#221F1B;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/chorizo.jpg" alt="Chorizo parrillero, Grilling chorizo" loading="lazy" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1"><div style="padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#E0632F">Chorizo parrillero</span><b style="font-size:18px">Grilling chorizo</b><span style="font-size:14px;color:#A39C92">8 links · 2 lb</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$16</span><span style="font-size:14px;font-weight:600;color:#E0632F">View →</span></div></div></a><a href="product-ribeye.html" data-cat="beef" class="pcard" style="background:#221F1B;border-radius:10px;overflow:hidden;display:flex;flex-direction:column"><img src="images/ribeye.jpg" alt="Ojo de bife, Ribeye" loading="lazy" style="display:block;width:100%;object-fit:cover;aspect-ratio:1/1"><div style="padding:16px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#E0632F">Ojo de bife</span><b style="font-size:18px">Ribeye</b><span style="font-size:14px;color:#A39C92">2 steaks · 1.5 lb</span><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span style="font-family:'IBM Plex Mono',monospace;font-size:16px;font-weight:500">$44</span><span style="font-size:14px;font-weight:600;color:#E0632F">View →</span></div></div></a></div></section>
+</main><footer style="border-top:1px solid #3A3530">
+<div style="max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;font-size:15px" class="rpx rgap">
+<div style="display:flex;flex-direction:column;gap:10px;max-width:320px"><a href="index.html" style="font-family:'Big Shoulders Display',sans-serif;font-weight:800;font-size:28px;text-transform:uppercase">Store name</a><span style="color:#A39C92;line-height:1.5">Argentine meat from La Pradera, Mendoza. Frozen at the plant, shipped to your door.</span></div>
+<nav aria-label="Shop" style="display:flex;flex-direction:column;gap:10px"><b>Shop</b><a href="shop.html">Asado boxes</a><a href="shop.html">Beef</a><a href="shop.html">Pork and chicken</a></nav>
+<nav aria-label="Learn" style="display:flex;flex-direction:column;gap:10px"><b>Learn</b><a href="cut-guide.html">Cut guide</a><a href="asado-guide.html">Asado guide</a></nav>
+</div>
+</footer></div>
+<button type="button" id="labeltoggle" aria-pressed="false" style="position:fixed;right:16px;bottom:16px;z-index:50;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #9FD3A8;background:#171513;color:#9FD3A8;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.4)">Show Shopify labels</button>
+<script>
+(function(){var b=document.getElementById('labeltoggle');var on=localStorage.getItem('labels')==='1';
+function set(){document.documentElement.classList.toggle('show-labels',on);b.setAttribute('aria-pressed',on?'true':'false');b.textContent=on?'Hide Shopify labels':'Show Shopify labels';}
+b.addEventListener('click',function(){on=!on;localStorage.setItem('labels',on?'1':'0');set();});set();})();
+</script>
+
+</body>
+</html>
